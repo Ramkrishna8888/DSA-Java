@@ -32,7 +32,10 @@ class Main {
         // unusual nodes so no need to delete manually like C++
 
        // # Deleting Head
-      
+
+        // Basic edge case 
+        if(head==null) return head;
+        
         Node newHead = head;
         head = head.next; 
        // System.out.println(head.data); head will be 2 now instead 1
