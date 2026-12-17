@@ -42,7 +42,27 @@ class Main {
             System.out.print(temp2.data+" ");
             temp2 = temp2.next;
         }
-      
+
+       // # Deleting Tail
+
+        // this edge case is important to handle always keep to handle the edge cases
+        if(head==null || head.next==null){
+            System.out.println("Null");
+        }
+        Node tempTail = head;
+        while(tempTail.next.next!=null){
+            tempTail = tempTail.next;
+        }
+        tempTail.next=null;
+
+        Node temp3 = head;
+        // printing all the data after deletion of the tail
+        while(temp3 != null){
+            System.out.print(temp3.data+" ");
+            temp3 = temp3.next;
+        }
+
+        
 
       
     }
