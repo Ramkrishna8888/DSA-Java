@@ -16,7 +16,8 @@ class Main{
     Node previous = null;
     while(temp2 != null){
         if(temp2.data == valueToRemove){
-        if(previous == null){
+           // this if conditon will run only when the value is present on head simply it's for head deletion
+            if(previous == null){
             head = temp2.next;
         }
         else{
