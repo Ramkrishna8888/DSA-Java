@@ -15,7 +15,7 @@ class Main{
         while(mover!=null){
             if(mover.next==null){
                 mover.next = newTail;
-                newTail.next = null;
+                break;
             }
             mover = mover.next;
         }
