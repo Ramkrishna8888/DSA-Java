@@ -13,13 +13,15 @@ class Main{
         int position = 2;
         Node newElement = new Node(3);
         Node Mover = head;
-        int count = 0;
-        while(Mover != null){
-          //edge case
+        int count = 1;
+
+             //edge case
             if(position == 1){
              newElement.next = head;
              head = newElement;
                    }
+        else{
+        while(Mover != null){
             count++;
             if(count==position){
                 if(Mover.next == null){
@@ -33,6 +35,7 @@ class Main{
                 }
             }
             Mover = Mover.next;
+        }
         }
 
         
