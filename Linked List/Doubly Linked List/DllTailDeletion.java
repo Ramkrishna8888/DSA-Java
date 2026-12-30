@@ -10,17 +10,23 @@ class Main{
         }
 
         // tail deletion
-        if(head == null || head.next == null){
+        if(head == null){
             System.out.print("Null");
         }
+        else if (head.next == null){
+           System.out.print("Null");
+        }
+        else{
         Node mover = head;
         Node previous = null;
         while(mover != null){
             if(mover.next == null){
                 previous.next = null;
+                break;
             }
             previous = mover;
             mover = mover.next;
+           }
         }
 
         while (head != null) {
