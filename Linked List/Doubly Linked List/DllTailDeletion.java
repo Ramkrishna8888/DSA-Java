@@ -18,13 +18,11 @@ class Main{
         }
         else{
         Node mover = head;
-        Node previous = null;
         while(mover != null){
             if(mover.next == null){
-                previous.next = null;
+                mover.back.next = null;
                 break;
             }
-            previous = mover;
             mover = mover.next;
            }
         }
